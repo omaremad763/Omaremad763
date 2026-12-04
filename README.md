@@ -1,6 +1,6 @@
 <p align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FFFF00&center=false&vCenter=true&width=500&lines=Building+Scalable+Distributed+Systems;Clean+Architecture+%26+CQRS+Enthusiast;Full-Stack+Expert" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FFFF00&center=false&vCenter=true&width=500&lines=Building+Scalable+Distributed+Systems;Clean+Architecture+%26+CQRS+Enthusiast;Full-Stack+Dev" alt="Typing SVG" />
   </a>
 </p>
 <h1>
